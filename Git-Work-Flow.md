@@ -21,6 +21,8 @@
             h. To add modified files to staging run:
                $ git add (path of the file)
                example: git add app/src/main/java/com/example/lifecompass/fragments/ExpenseFragment.java
+               To add all files run:
+               $ git add --all        
             i. To remove file from staging run:
                $ git restore --staged
             j. To commit run the command:
