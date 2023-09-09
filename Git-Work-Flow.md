@@ -10,7 +10,6 @@
 
             c. Check the current selected branch using command (Note: there is * before the branch name of selected branch):
                $ git branch 
-              ![image](https://github.com/rtatzs/workflow/assets/7050455/b52f6ff0-57fb-4673-aac3-5cf180981961)
-
-            d.   
+            d. Perform your updates in the source code
+            e.   
        
