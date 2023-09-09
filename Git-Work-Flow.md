@@ -2,7 +2,7 @@
 ### Part 2: How To add Feature to Master Branch?
             a. Select source branch using command:
                $ git checkout master
-               Note to check the list of branch run: 
+               Note to check the list of branches run: 
                $ git branch
             b. Pull latest update from the branch using command: 
                $ git pull
