@@ -1,1 +1,0 @@
-### Step 1: Clone Remote Repository in your local machine
