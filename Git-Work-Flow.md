@@ -1,4 +1,8 @@
 ### Part 1: How To Clone Remote Repository?
+            a. git init
+            b. git clone https://github.com/rtatzs/My-Portfolio.git
+            c. git pull 
+
 ### Part 2: How To add Feature to Master Branch?
             a. Select source branch using command:
                $ git checkout master
